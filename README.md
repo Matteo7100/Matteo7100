@@ -13,6 +13,5 @@ I am deeply passionate about **Robotics, AI, and Machine Learning** 🤖.
 
 My projects involve designing algorithms for autonomous systems, Generative AI and Human-Robot interaction. 
 
-Currently, I am expanding my horizon by diving deep into the world of **Cybersecurity** 🔐.
 
 ---
